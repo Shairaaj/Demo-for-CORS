@@ -1,6 +1,6 @@
 document.getElementById("getUserBtn").addEventListener("click", () => {
 
-  fetch("http://localhost:5000/api/getUser")
+  fetch("http://localhost:3000/api/getUser")
     .then((response) => response.text())
     .then((data) => {
       document.getElementById("response").textContent = data;
